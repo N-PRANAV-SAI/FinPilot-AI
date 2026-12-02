@@ -2,7 +2,7 @@ import sys
 import time
 from pathlib import Path
 
-workspace = Path(r"C:\Users\Pranav\Downloads\FinPilot-AI\FinPilot-AI")
+workspace = Path(__file__).resolve().parent
 if str(workspace) not in sys.path:
     sys.path.insert(0, str(workspace))
 

@@ -1,6 +1,6 @@
 from pathlib import Path
 
-html = Path(r"C:\Users\Pranav\Downloads\FinPilot-AI\FinPilot-AI\frontend\dist\index.html").read_text(encoding="utf-8")
+html = (Path(__file__).resolve().parent / "frontend" / "dist" / "index.html").read_text(encoding="utf-8")
 marker = '<script type="text/babel"'
 start = html.find(marker)
 end = html.rfind("</script>")

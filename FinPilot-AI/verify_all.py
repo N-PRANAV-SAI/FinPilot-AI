@@ -18,7 +18,7 @@ import json
 from pathlib import Path
 
 # Setup paths
-workspace = Path(r"C:\Users\Pranav\Downloads\FinPilot-AI\FinPilot-AI")
+workspace = Path(__file__).resolve().parent
 if str(workspace) not in sys.path:
     sys.path.insert(0, str(workspace))
 
@@ -235,7 +235,7 @@ def run_suite():
 
     # 13. Single Page Application (SPA) Bundle Verification
     print("\n[TEST 13] Verifying React 18 Single Page Application Bundle...")
-    dist_file = Path(r"C:\Users\Pranav\Downloads\FinPilot-AI\FinPilot-AI\frontend\dist\index.html")
+    dist_file = workspace / "frontend" / "dist" / "index.html"
     assert dist_file.exists(), "frontend/dist/index.html is missing!"
     html_content = dist_file.read_text(encoding="utf-8")
     assert "FinPilot AI" in html_content, "Missing FinPilot AI in index.html"
