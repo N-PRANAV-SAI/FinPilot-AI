@@ -12,6 +12,10 @@ FinPilot AI is an institutional-grade financial analytics and simulated investme
 
 All trading operations remain **100% simulated** with zero real-money connectivity.
 
+- **Live App:** [https://finpliot-ai.streamlit.app/](https://finpliot-ai.streamlit.app/)
+- **Demo Video:** [https://youtu.be/j7QxwJFl6J4?si=IfaHweMUP--ioojG](https://youtu.be/j7QxwJFl6J4?si=IfaHweMUP--ioojG)
+- **GitHub Repository:** [https://github.com/N-PRANAV-SAI/FinPilot-AI](https://github.com/N-PRANAV-SAI/FinPilot-AI)
+
 ---
 
 ## 📑 Table of Contents
@@ -158,7 +162,7 @@ FinPilot AI enforces strict time-series integrity:
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/your-username/FinPilot-AI.git
+git clone https://github.com/N-PRANAV-SAI/FinPilot-AI.git
 cd FinPilot-AI
 
 # 2. Create virtual environment
